@@ -14,6 +14,19 @@
 
 **Consequência:** o faturamento real pode ter mais de um valor possível para esses pedidos.
 
+### Eventos depois da exclusão (pedidos 10011, 10029 e 10126)
+
+**Decisão:** vale o evento mais recente, mesmo depois de um `D`.
+
+**Alternativa descartada:** tratar a exclusão como definitiva.
+
+**Pendência:** confirmar com a área de negócio se um pedido excluído pode voltar a existir. Se não puder, o resultado desses três pedidos muda.
+
+## Decisões tomadas
+
+- **Fuso:** o destino é tratado como UTC e convertido antes da comparação. Evidência: em 125 pedidos, o horário do destino está exatamente 3h à frente do último evento da origem (`-03:00`).
+- **Último evento sem valor (10064, 10098 e 10119):** herda o último valor preenchido do pedido, com sinalização (`valor_herdado`). Descartado: marcar o valor como desconhecido.
+
 ## Uso de IA
 
-- Claude (Anthropic): exploração inicial dos dados, sugestão da arquitetura (DuckDB + Python) e redação deste documento a partir das decisões que tomei.
+- Claude (Anthropic): exploração inicial dos dados, sugestão da arquitetura (DuckDB + Python) e redação deste documento a partir das decisões que tomei e escrita da primeira versão do código.

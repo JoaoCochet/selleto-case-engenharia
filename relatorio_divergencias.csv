@@ -1,0 +1,31 @@
+id_pedido,tipo_divergencia,valor_origem,valor_destino,detalhe
+10001,cliente_divergente,542,565,id_cliente diferente entre origem e destino
+10002,duplicado_no_destino,NOVO 1912.59,2 linhas,Mesmo id_pedido aparece mais de uma vez no destino
+10003,cliente_divergente,528,551,id_cliente diferente entre origem e destino
+10010,excluido_presente_no_destino,excluido (operacao D),CANCELADO 3676.05,Pedido excluido na origem continua na tabela analitica
+10022,status_divergente,CANCELADO,ENVIADO,Status do destino nao e o status atual da origem (destino desatualizado ou evento perdido)
+10024,excluido_presente_no_destino,excluido (operacao D),PAGO 4785.77,Pedido excluido na origem continua na tabela analitica
+10026,excluido_presente_no_destino,excluido (operacao D),ENVIADO 1402.95,Pedido excluido na origem continua na tabela analitica
+10028,ausente_no_destino,PAGO 2496.64,"",Pedido existe na origem e nao aparece no destino
+10032,duplicado_no_destino,CANCELADO 5049.10,2 linhas,Mesmo id_pedido aparece mais de uma vez no destino
+10038,excluido_presente_no_destino,excluido (operacao D),ENTREGUE 2243.24,Pedido excluido na origem continua na tabela analitica
+10050,status_divergente,PAGO,CANCELADO,Status do destino nao e o status atual da origem (destino desatualizado ou evento perdido)
+10050,valor_divergente,3674.19,3563.92,Valor do destino difere do valor atual da origem alem da tolerancia de arredondamento
+10054,empate_timestamp_ambiguo,PAGO 4096.05 | ENVIADO 3792.64,PAGO 4096.05,Dois eventos conflitantes no mesmo instante na origem; nao e possivel afirmar que o destino esta errado
+10056,excluido_presente_no_destino,excluido (operacao D),CANCELADO 4162.75,Pedido excluido na origem continua na tabela analitica
+10064,valor_ausente_na_origem,sem valor (ultimo conhecido: 1195.80),0.00,Evento mais recente da origem veio sem valor_total e o destino gravou 0.00; valor real desconhecido
+10075,valor_divergente,3724.27,3896.37,Valor do destino difere do valor atual da origem alem da tolerancia de arredondamento
+10079,duplicado_no_destino,ENVIADO 516.00,2 linhas,Mesmo id_pedido aparece mais de uma vez no destino
+10080,ausente_no_destino,PAGO 2047.36,"",Pedido existe na origem e nao aparece no destino
+10084,valor_divergente,761.05,815.50,Valor do destino difere do valor atual da origem alem da tolerancia de arredondamento
+10093,status_divergente,ENTREGUE,PAGO,Status do destino nao e o status atual da origem (destino desatualizado ou evento perdido)
+10098,valor_ausente_na_origem,sem valor (ultimo conhecido: 2033.93),0.00,Evento mais recente da origem veio sem valor_total e o destino gravou 0.00; valor real desconhecido
+10099,ausente_no_destino,ENTREGUE 190.47,"",Pedido existe na origem e nao aparece no destino
+10105,empate_timestamp_ambiguo,PAGO 6125.21 | ENVIADO 6615.23,ENVIADO 6615.23,Dois eventos conflitantes no mesmo instante na origem; nao e possivel afirmar que o destino esta errado
+10107,status_divergente,CANCELADO,ENVIADO,Status do destino nao e o status atual da origem (destino desatualizado ou evento perdido)
+10116,ausente_no_destino,PAGO 5031.75,"",Pedido existe na origem e nao aparece no destino
+10119,valor_ausente_na_origem,sem valor (ultimo conhecido: 2606.28),0.00,Evento mais recente da origem veio sem valor_total e o destino gravou 0.00; valor real desconhecido
+10127,duplicado_no_destino,ENVIADO 4688.94,2 linhas,Mesmo id_pedido aparece mais de uma vez no destino
+10135,ausente_no_destino,ENVIADO 1407.42,"",Pedido existe na origem e nao aparece no destino
+10140,cliente_divergente,510,533,id_cliente diferente entre origem e destino
+10149,empate_timestamp_ambiguo,CANCELADO 3649.10 | PAGO 3378.80,CANCELADO 3649.10,Dois eventos conflitantes no mesmo instante na origem; nao e possivel afirmar que o destino esta errado
